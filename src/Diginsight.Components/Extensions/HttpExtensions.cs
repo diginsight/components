@@ -71,7 +71,7 @@ public static class HttpExtensions
         HttpMethod method, string url, object? requestBody, string description, CancellationToken cancellationToken
     )
     {
-        using var activity = Observability.ActivitySource.StartMethodActivity(T, logger, new { method, url, requestBody, description });
+        using var activity = Observability.ActivitySource.StartMethodActivity(logger, T, new { method, url, requestBody, description });
 
         using HttpRequestMessage requestMessage = new(method, url);
         if (requestBody != null)

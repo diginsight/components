@@ -82,7 +82,7 @@ namespace Diginsight.Components.Azure
 
         public override async Task<TransactionalBatchResponse> ExecuteAsync(CancellationToken cancellationToken = default)
         {
-            using var activity = Observability.ActivitySource.StartMethodActivity(TClass, logger, () => new {
+            using var activity = Observability.ActivitySource.StartMethodActivity(logger, TClass, () => new {
                 container = container?.Id,
                 database = container?.Database?.Id
             });
@@ -119,7 +119,7 @@ namespace Diginsight.Components.Azure
 
         public override async Task<TransactionalBatchResponse> ExecuteAsync(TransactionalBatchRequestOptions? requestOptions, CancellationToken cancellationToken = default)
         {
-            using var activity = Observability.ActivitySource.StartMethodActivity(TClass, logger, () => new {
+            using var activity = Observability.ActivitySource.StartMethodActivity(logger, TClass, () => new {
                 container = container?.Id,
                 database = container?.Database?.Id,
                 hasRequestOptions = requestOptions != null

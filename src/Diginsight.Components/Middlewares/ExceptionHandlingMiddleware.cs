@@ -23,7 +23,7 @@ public class ExceptionHandlingMiddleware
 
     public async Task InvokeAsync(HttpContext context)
     {
-        using var activity = Observability.ActivitySource.StartMethodActivity(TClass, logger);
+        using var activity = Observability.ActivitySource.StartMethodActivity(logger, TClass);
 
         try
         {

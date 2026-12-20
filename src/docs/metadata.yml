@@ -1,0 +1,6 @@
+schema: smartdocs-metadata/v1
+space:
+  title: Components
+  icon: "🧩"
+  description: Observable .NET libraries for Azure integrations, configuration, and data access.
+  repository-url: https://github.com/diginsight/components

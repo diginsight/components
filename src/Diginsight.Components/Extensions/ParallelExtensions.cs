@@ -1,4 +1,4 @@
-﻿#region using
+#region using
 #endregion
 
 using Diginsight.Diagnostics;
@@ -17,7 +17,7 @@ public static class ParallelExtensions
 
     public static async Task<IEnumerable<R>> ForEachAsync<T, R>(this IEnumerable<T> source, Func<T, Task<R>> body, ParallelOptions options)
     {
-        using var activity = Observability.ActivitySource.StartMethodActivity(ParallelExtensions.T, logger, new { body, options });
+        using var activity = Observability.ActivitySource.StartMethodActivity(logger, ParallelExtensions.T, new { body, options });
 
         var tasks = new List<Task<R>>();
 
@@ -41,7 +41,7 @@ public static class ParallelExtensions
 
     public static async Task<IEnumerable<T>> WhenAllAsync<T>(this IEnumerable<Func<Task<T>>> asyncFuncs, ParallelOptions parallelOptions = null)
     {
-        using var activity = Observability.ActivitySource.StartMethodActivity(ParallelExtensions.T, logger, new { asyncFuncs, parallelOptions });
+        using var activity = Observability.ActivitySource.StartMethodActivity(logger, ParallelExtensions.T, new { asyncFuncs, parallelOptions });
 
         if (asyncFuncs == null) throw new ArgumentNullException(nameof(asyncFuncs));
         parallelOptions ??= new ParallelOptions();

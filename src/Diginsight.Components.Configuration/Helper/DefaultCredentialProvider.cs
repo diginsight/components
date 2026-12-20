@@ -53,7 +53,7 @@ public sealed class DefaultCredentialProvider : ICredentialProvider
     /// <returns>A ChainedTokenCredential that tries multiple authentication methods in order</returns>
     public TokenCredential Get(IConfiguration configuration)
     {
-        using var activity = Observability.ActivitySource.StartMethodActivity(TClass, logger, () => new { configuration });
+        using var activity = Observability.ActivitySource.StartMethodActivity(logger, TClass, () => new { configuration });
 
         ICollection<TokenCredential> credentials = new List<TokenCredential>();
 

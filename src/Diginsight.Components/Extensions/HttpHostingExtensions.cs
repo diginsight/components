@@ -18,7 +18,7 @@ public static class HttpHostingExtensions
         this IHttpClientBuilder builder, Action<AuthenticatedClientOptions>? configureOptions = null
     )
     {
-        using var activity = Observability.ActivitySource.StartMethodActivity(T, logger, new { builder, configureOptions });
+        using var activity = Observability.ActivitySource.StartMethodActivity(logger, T, new { builder, configureOptions });
 
         string clientName = builder.Name;
 

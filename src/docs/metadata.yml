@@ -1,5 +1,7 @@
 schema: smartdocs-metadata/v1
 space:
+  id: diginsight.components
+  route-base: /diginsight.components
   title: Components
   icon: "🧩"
   description: Observable .NET libraries for Azure integrations, configuration, and data access.

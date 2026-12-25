@@ -4,5 +4,6 @@ space:
   route-base: /diginsight.components
   title: Components
   icon: "🧩"
+  icon-path: images/components-puzzle-white.svg
   description: Observable .NET libraries for Azure integrations, configuration, and data access.
   repository-url: https://github.com/diginsight/components

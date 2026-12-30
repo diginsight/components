@@ -8,7 +8,7 @@ space:
   accent-color: "#7fbd73"
   accent-color-dark: "#589d59"
   header-color: "#5b7546"
-  body-color: "#f3f9f2"
+  body-color: "#f9fcf9"
   body-color-dark: "#182520"
   description: Observable .NET libraries for Azure integrations, configuration, and data access.
   repository-url: https://github.com/diginsight/components

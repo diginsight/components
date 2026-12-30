@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="13.9 10.7 53 53">
+  <!-- The fill reads on light surfaces; the white outline separates it from blue and dark ones. -->
+  <path fill="#16a34a" stroke="#fff" stroke-width="7" stroke-linejoin="round" paint-order="stroke" d="M42.75 23.75h11.083v11.083h6.334v9.5h-6.334V57H42.75v-6.333h-9.5V57H20.583V44.333h6.334v-9.5h-6.334v-11.083H33.25v-6.333h9.5v6.333Z"/>
+</svg>

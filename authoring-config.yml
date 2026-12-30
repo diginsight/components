@@ -1,0 +1,62 @@
+repository:
+  name: diginsight/components
+  product: Diginsight Components
+  root: .
+  roots:
+    github: .github
+    agents: .github/agents
+    context: .copilot/context
+    instructions: .github/instructions
+    prompt_snippets: .github/prompt-snippets
+    prompts: .github/prompts
+    skills: .github/skills
+    templates: .github/templates
+    metadata: .metadata
+    changelogs: .copilot/changelogs
+  guidance_paths:
+    system_parameters: .copilot/context/04.00-planning/10.50-system-parameters.md
+    metadata_layout: .copilot/context/00.00-core/10.30-document-metadata-layout.md
+    context_structure_index: .copilot/context/STRUCTURE-README.md
+    work_item_plan_template: .github/templates/04.00-planning/10.20-work-item-plan.template.md
+    article_template_root: .github/templates/01.00-writing
+    band_contracts:
+    - .copilot/context/10.20-app-documentation
+    - .copilot/context/10.10-app-validation
+    - .copilot/context/11.00-app-migration
+alignment:
+  local_paths:
+  - .github/workflows/*
+  - .github/copilot/*
+  - .github/00.00-repository-structure.md
+  - .copilot/legacy/*
+  - .copilot/temp/*
+  - .copilot/tmp/*
+  - .copilot/scripts/*
+  - scripts/01. arm/AdxCreate.ps1
+  - scripts/01. arm/AdxParameters.json
+  - scripts/01. arm/AdxTemplate.json
+  - scripts/01. arm/ConnectToAzure.ps1
+  - scripts/01. arm/DeployARMTemplate.ps1
+  - scripts/01.dev/kube/deployment.yaml
+  - scripts/01.dev/kube/ingress.yaml
+  - scripts/01.dev/kube/service.yaml
+  - scripts/Common.ps1
+  - scripts/Config/NuGet.Config
+  - scripts/convert-utf8.ps1
+  - scripts/gen_pptx_v3.py
+  - scripts/gen_pptx_v3b.py
+  - scripts/kube/deployment.yaml
+  - scripts/kube/ingress.yaml
+  - scripts/kube/service.yaml
+  - scripts/nuget.exe
+  - scripts/read_pptx.py
+  - scripts/v2/00. DumpVariables.ps1
+  - scripts/v2/01. DumpContext.ps1
+  - scripts/v2/06. Copy2AzureStorage.ps1
+  - scripts/v2/Common.ps1
+  - scripts/v2/nuget.exe
+  - .github/prompts/doc-generate changelog for commit range.prompt.md
+  - .github/templates/YYYYMMDD ChangeLog Template.md
+agnosticism:
+  own_tokens: ["diginsight/components", "Diginsight Components"]
+  documentation_hosts: ["learn-testmc-app-itn-01.azurewebsites.net"]
